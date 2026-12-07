@@ -164,7 +164,7 @@ async function checkSession() {
       await loadCourses();
     } else if (response.status === 503) loginError.textContent = result.error || 'ورود امن هنوز روی سرویس میزبانی پیکربندی نشده است.';
   } catch {
-    loginError.textContent = 'اتصال پنل برقرار نشد. پنل باید روی Cloudflare Pages منتشر شود.';
+    loginError.textContent = 'اتصال پنل برقرار نشد. بررسی کن برنامهٔ Node.js در لیارا فعال باشد.';
   }
 }
 
