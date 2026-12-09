@@ -11,7 +11,7 @@ const SESSION_SECONDS = 8 * 60 * 60;
 const MAX_BODY_BYTES = 16 * 1024;
 const PUBLIC_FILES = new Set([
   'index.html', 'admin.html', 'assignments.html', 'learner.html',
-  'app.js', 'admin.js', 'assignments.js', 'style.css', 'admin.css', 'material.css', 'logo.jpg'
+  'app.js', 'admin.js', 'assignments.js', 'style.css', 'admin.css', 'material.css', 'ux.css', 'logo.jpg'
 ]);
 const MIME_TYPES = {
   '.css': 'text/css; charset=utf-8',
